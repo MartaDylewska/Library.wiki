@@ -2,6 +2,7 @@ Library management system
 - 3 access levels (reader, librarian, administrator)
  - all CRUD operations on entities
  - utilization of jdbc (postgresql) - cooperation with ElephantSQL database
+
 ![entryPanel](https://github.com/MartaDylewska/Library/blob/master/src/main/resources/EntryPanel.PNG)
 
 After logging in as a reader, all available options are listed.
